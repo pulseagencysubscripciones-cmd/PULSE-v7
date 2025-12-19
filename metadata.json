@@ -1,0 +1,8 @@
+{
+  "name": "OMNI-DAN-V6 Gemini Edition",
+  "description": "Sistema de consultoría cognitiva avanzada optimizado para Gemini 3 Pro. Incluye auditoría multimodal, generación de código y estrategia de mercado.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
